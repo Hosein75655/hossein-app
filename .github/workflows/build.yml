@@ -51,5 +51,4 @@ jobs:
         with:
           name: package
           path: bin/*.apk
-0
 
