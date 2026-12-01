@@ -36,7 +36,10 @@ jobs:
             libncursesw5-dev \
             libsqlite3-dev \
             libreadline-dev \
-            libbz2-dev
+            libbz2-dev \
+            zip \
+            unzip \
+            openjdk-17-jdk
 
       - name: Install Buildozer and Cython
         run: |
@@ -51,4 +54,3 @@ jobs:
         with:
           name: package
           path: bin/*.apk
-
